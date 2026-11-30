@@ -11,7 +11,7 @@ I work across the stack, from mechanical design and embedded firmware to ROS, co
 
 | When | Length | Role | Where |
 |:--|--:|:--|:--|
-| 2026.03 – now | 9 mo | **M.S. student, Artificial Intelligence** | Gachon University · IRASC Lab |
+| 2026.03 – now | 10 mo | **M.S. student, Artificial Intelligence** | Gachon University · IRASC Lab |
 | 2025.12 – 2026.02 | 3 mo | **Embedded Team Intern** | ROBOTIS |
 | 2023.03 – 2025.07 | 2 yr 5 mo | **Hardware Development Intern** | RoboGates |
 | 2022.04 – 2023.10 | – | Signaller, military service | ROK Army · 83rd Tank Battalion |
