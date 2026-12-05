@@ -51,6 +51,11 @@ I work across the stack, from mechanical design and embedded firmware to ROS, co
 
 ## Projects
 
+<p>
+<a href="https://stanase.com/projects/microduck/"><img src="assets/microduck-walk.gif" height="260" alt="Microduck walking on a table"></a>
+<a href="https://stanase.com/projects/microduck/"><img src="assets/microduck.jpg" height="260" alt="Microduck, front view"></a>
+</p>
+
 | Project | Posts | What it is | Built with |
 |:--|--:|:--|:--|
 | [Microduck · Gwakgwak](https://stanase.com/projects/microduck/) | 1 | Building Pollen Robotics’ open-source bipedal robot and teaching it to walk with a reinforcement-learning policy. | Raspberry Pi 4, Dynamixel XL330, ONNX Runtime, mjlab |

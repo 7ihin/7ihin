@@ -24,6 +24,13 @@ const AWARDS = [
   { year: 2018, result: 'Champion', event: 'Intelligent Robot Competition, Suwon Information & Science Festival', strong: true },
 ];
 
+// Real photos and clips only, shown in one row above the Projects table (files in assets/).
+const MEDIA = [
+  { src: 'assets/microduck-walk.gif', alt: 'Microduck walking on a table', link: 'microduck' },
+  { src: 'assets/microduck.jpg', alt: 'Microduck, front view', link: 'microduck' },
+];
+const MEDIA_HEIGHT = 260;
+
 // Same projects as stanase.com/projects (src/data/projects.json there).
 const PROJECTS = [
   {
@@ -129,6 +136,10 @@ function length(from, to) {
     }),
   ].join('\n');
 
+  const media = MEDIA.length
+    ? `<p>\n${MEDIA.map((m) => `<a href="${SITE}/projects/${m.link}/"><img src="${m.src}" height="${MEDIA_HEIGHT}" alt="${m.alt}"></a>`).join('\n')}\n</p>\n\n`
+    : '';
+
   const writing = latest.map((it) => `- ${it.date} · [${it.title}](${it.url})`).join('\n');
 
   const text = `# LEO · Kwon Minjae
@@ -152,7 +163,7 @@ ${stats}
 
 ## Projects
 
-${projects}
+${media}${projects}
 
 ## Awards
 
