@@ -3,7 +3,7 @@
 Robotics engineer and M.S. student at IRASC Lab, Gachon University, working on reinforcement learning for multi-camera PTZ control.
 I work across the stack, from mechanical design and embedded firmware to ROS, control and autonomy, and I like turning hardware into systems that actually move: design it, build it, test it, iterate.
 
-**1,450** commits since Jan 2025 · **106** days with a commit · **16** repositories (13 private) · **732,508** lines of code, 62 % Python · **19** blog posts
+**1,466** commits since Jan 2025 · **108** days with a commit · **16** repositories (13 private) · **748,889** lines of code, 62 % Python · **19** blog posts
 
 [stanase.com ↗](https://stanase.com) · [minmj0815@gachon.ac.kr](mailto:minmj0815@gachon.ac.kr) · [LinkedIn ↗](https://www.linkedin.com/in/%EB%AF%BC%EC%9E%AC-%EA%B6%8C-6047a9302/)
 
@@ -22,27 +22,27 @@ I work across the stack, from mechanical design and embedded firmware to ROS, co
 <!-- STATS:START -->
 | | 2025 | 2026 | Total |
 |:--|--:|--:|--:|
-| Commits | 45 | 1,405 | 1,450 |
-| Days with a commit | 7 | 99 | 106 |
+| Commits | 45 | 1,421 | 1,466 |
+| Days with a commit | 7 | 101 | 108 |
 | Repositories | 2 | 16 | 16 |
-| Code lines added | 230 | 732,278 | 732,508 |
-| Code lines deleted | 122 | 71,807 | 71,929 |
+| Code lines added | 230 | 748,659 | 748,889 |
+| Code lines deleted | 122 | 71,830 | 71,952 |
 
 **Commits per month**
 
 | Jan<br>26 | Feb<br>26 | Mar<br>26 | Apr<br>26 | May<br>26 | Jun<br>26 | Jul<br>26 | Aug<br>26 | Sep<br>26 | Oct<br>26 | Nov<br>26 | Dec<br>26 |
 |--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| 0 | 0 | 0 | 37 | 141 | 55 | 53 | 145 | 447 | 318 | 134 | 75 |
+| 0 | 0 | 0 | 37 | 141 | 55 | 53 | 145 | 447 | 318 | 134 | 91 |
 
 **Code by language**
 
 | Language | Lines added | Lines deleted | Share | Repositories |
 |:--|--:|--:|--:|--:|
-| Python | 450,679 | 42,504 | 61.5 % | 12 |
-| Rust | 107,066 | 0 | 14.6 % | 1 |
-| JavaScript | 58,557 | 11,464 | 8.0 % | 8 |
-| TypeScript | 49,521 | 10,173 | 6.8 % | 3 |
-| Shell | 24,227 | 514 | 3.3 % | 11 |
+| Python | 466,328 | 42,512 | 62.3 % | 12 |
+| Rust | 107,257 | 15 | 14.3 % | 1 |
+| JavaScript | 58,557 | 11,464 | 7.8 % | 8 |
+| TypeScript | 49,521 | 10,173 | 6.6 % | 3 |
+| Shell | 24,768 | 514 | 3.3 % | 11 |
 | CSS | 20,050 | 5,155 | 2.7 % | 6 |
 | Java | 7,673 | 254 | 1.0 % | 3 |
 | HTML | 7,253 | 1,840 | 1.0 % | 8 |
