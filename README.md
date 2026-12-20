@@ -3,7 +3,7 @@
 Robotics engineer and M.S. student at IRASC Lab, Gachon University, working on reinforcement learning for multi-camera PTZ control.
 I work across the stack, from mechanical design and embedded firmware to ROS, control and autonomy, and I like turning hardware into systems that actually move: design it, build it, test it, iterate.
 
-**1,514** commits since Jan 2025 · **112** days with a commit · **16** repositories (13 private) · **761,205** lines of code, 63 % Python · **19** blog posts
+**1,523** commits since Jan 2025 · **112** days with a commit · **16** repositories (13 private) · **761,885** lines of code, 63 % Python · **19** blog posts
 
 [stanase.com ↗](https://stanase.com) · [minmj0815@gachon.ac.kr](mailto:minmj0815@gachon.ac.kr) · [LinkedIn ↗](https://www.linkedin.com/in/%EB%AF%BC%EC%9E%AC-%EA%B6%8C-6047a9302/)
 
@@ -22,27 +22,27 @@ I work across the stack, from mechanical design and embedded firmware to ROS, co
 <!-- STATS:START -->
 | | 2025 | 2026 | Total |
 |:--|--:|--:|--:|
-| Commits | 45 | 1,469 | 1,514 |
+| Commits | 45 | 1,478 | 1,523 |
 | Days with a commit | 7 | 105 | 112 |
 | Repositories | 2 | 16 | 16 |
-| Code lines added | 230 | 760,975 | 761,205 |
-| Code lines deleted | 122 | 71,926 | 72,048 |
+| Code lines added | 230 | 761,655 | 761,885 |
+| Code lines deleted | 122 | 71,958 | 72,080 |
 
 **Commits per month**
 
 | Jan<br>26 | Feb<br>26 | Mar<br>26 | Apr<br>26 | May<br>26 | Jun<br>26 | Jul<br>26 | Aug<br>26 | Sep<br>26 | Oct<br>26 | Nov<br>26 | Dec<br>26 |
 |--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| 0 | 0 | 0 | 37 | 141 | 55 | 53 | 145 | 447 | 318 | 134 | 139 |
+| 0 | 0 | 0 | 37 | 141 | 55 | 53 | 145 | 447 | 318 | 134 | 148 |
 
 **Code by language**
 
 | Language | Lines added | Lines deleted | Share | Repositories |
 |:--|--:|--:|--:|--:|
-| Python | 476,867 | 42,551 | 62.6 % | 12 |
+| Python | 477,288 | 42,556 | 62.6 % | 12 |
 | Rust | 107,257 | 15 | 14.1 % | 1 |
 | JavaScript | 58,673 | 11,464 | 7.7 % | 9 |
 | TypeScript | 49,521 | 10,173 | 6.5 % | 3 |
-| Shell | 26,429 | 571 | 3.5 % | 11 |
+| Shell | 26,688 | 598 | 3.5 % | 11 |
 | CSS | 20,050 | 5,155 | 2.6 % | 6 |
 | Java | 7,673 | 254 | 1.0 % | 3 |
 | HTML | 7,253 | 1,840 | 1.0 % | 8 |
