@@ -99,7 +99,7 @@ Certifications: Electronics Technician · Electronic CAD Technician · Informati
 <!-- BLOG-POST-LIST:START -->
 - 2026-11-05 · [딥러닝 기초와 Nearest Neighbor Classifiers](https://stanase.com/posts/fundamentals-of-deep-learning-and-nearest-neighbor-classifiers/)
 - 2026-11-04 · [신경망이란 무엇인가](https://stanase.com/posts/what-is-a-neural-network/)
-- 2026-11-03 · [Microduck 1 - 첫걸음 떼기](https://stanase.com/posts/microduck-build-log/)
+- 2026-11-03 · [Microduck 1편](https://stanase.com/posts/microduck-build-log/)
 - 2026-10-22 · [You Only Look Once: Unified, Real-Time Object Detection](https://stanase.com/posts/you-only-look-once-unified-real-time-object-detection/)
 - 2026-10-20 · [통신 1 - CAN](https://stanase.com/posts/1-can/)
 <!-- BLOG-POST-LIST:END -->
