@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-24",
- "commits": 1546,
- "days": 114,
+ "updated": "2026-12-25",
+ "commits": 1554,
+ "days": 116,
  "repos": 16,
  "private": 13,
- "added": 764622,
- "deleted": 72475,
+ "added": 767405,
+ "deleted": 73065,
  "first": "2025-01",
  "top_lang": "Python",
- "top_share": 62.4
+ "top_share": 62.2
 }
