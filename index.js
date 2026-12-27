@@ -12,7 +12,7 @@ const UA = 'Mozilla/5.0 (compatible; GitHubActions/1.0; +https://github.com/7ihi
 const TIMELINE = [
   { from: '2026-03', to: null, role: 'M.S. student, Artificial Intelligence', where: 'Gachon University · IRASC Lab', strong: true, length: true },
   { from: '2025-12', to: '2026-02', role: 'Embedded Team Intern', where: 'ROBOTIS', strong: true, length: true },
-  { from: '2023-03', to: '2025-07', role: 'Hardware Development Intern', where: 'RoboGates', strong: true, length: true },
+  { from: '2023-10', to: '2025-07', role: 'Hardware Development Intern', where: 'RoboGates', strong: true, length: true },
   { from: '2022-04', to: '2023-10', role: 'Signaller, military service', where: 'ROK Army · 83rd Tank Battalion' },
   { from: '2021-02', to: '2026-02', role: 'B.S., Future Automotive Engineering', where: 'Gachon University' },
 ];
@@ -76,7 +76,7 @@ const monthYear = (iso) =>
   new Date(`${iso.slice(0, 7)}-01T00:00:00Z`).toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
 const dot = (ym) => ym.replace('-', '.');
 
-// Months from start to end, both months counted (Mar 2023 – Jul 2025 = 2 yr 5 mo).
+// Months from start to end, both months counted (Oct 2023 – Jul 2025 = 1 yr 10 mo).
 function length(from, to) {
   const now = new Date(Date.now() + 9 * 3600e3); // KST
   const [fy, fm] = from.split('-').map(Number);
