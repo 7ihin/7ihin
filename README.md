@@ -1,8 +1,8 @@
 # Minjae Kwon
 
-I build robots and get them moving with reinforcement learning. I care most about carrying what a policy learns in simulation over to a real robot.
-
 M.S. student in the [iRASC Lab](https://sites.google.com/view/irasc/home) at Gachon University, advised by Prof. Andrew Jaeyong Choi.
+
+My research interests include reinforcement learning, sim-to-real transfer, legged locomotion, and multi-camera control.
 
 [Website](https://stanase.com/about/) · [Google Scholar](https://scholar.google.com/citations?user=Bb4q-B4AAAAJ) · [LinkedIn](https://www.linkedin.com/in/7ihin/) · [minmj0815@gachon.ac.kr](mailto:minmj0815@gachon.ac.kr)
 
@@ -19,7 +19,7 @@ M.S. student in the [iRASC Lab](https://sites.google.com/view/irasc/home) at Gac
 
 ### Things I made
 
-- [Microduck](https://stanase.com/projects/microduck/): a small biped I’m teaching to walk
+- [Microduck](https://stanase.com/projects/microduck/): RL locomotion on Pollen Robotics’ open-source biped
 - [Sight](https://stanase.com/projects/sight/): a robot work light
 - [Sweld](https://stanase.com/projects/sweld/): a second display app for Mac
 
